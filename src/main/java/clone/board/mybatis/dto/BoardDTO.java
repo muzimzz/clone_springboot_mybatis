@@ -10,12 +10,12 @@ import java.util.List;
 @Getter
 @Setter
 @ToString
-public class BoardDto {
+public class BoardDTO {
 
     private Long id;
+    private String boardTitle;
     private String boardWriter;
     private String boardPass;
-    private String boardTitle;
     private String boardContents;
     private int boardHits;
     private String createdAt;
