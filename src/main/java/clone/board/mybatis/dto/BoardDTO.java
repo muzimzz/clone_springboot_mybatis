@@ -5,6 +5,8 @@ import lombok.Setter;
 import lombok.ToString;
 import org.springframework.web.multipart.MultipartFile;
 
+import java.util.ArrayList;
+import java.util.Collection;
 import java.util.List;
 
 @Getter
@@ -20,6 +22,5 @@ public class BoardDTO {
     private int boardHits;
     private String createdAt;
     private int fileAttached;
-    private List<MultipartFile> boardFile;
-
+    private List<MultipartFile> boardFileList;
 }
